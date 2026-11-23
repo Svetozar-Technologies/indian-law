@@ -1,7 +1,7 @@
 obj_root:
   status partial
-  refreshStartedAt `2026-11-16T09:49:21.846Z`
-  updatedAt `2026-11-16T10:47:25.581Z`
+  refreshStartedAt `2026-11-23T10:51:03.000Z`
+  updatedAt `2026-11-23T11:46:05.302Z`
   manifest data/laws.discovered.lino
   regionalSources data/regional-sources.discovered.lino
   output docs
@@ -11,8 +11,8 @@ obj_root:
   progressIntervalMs 30000
   totalLaws 845
   completedLaws 0
-  pendingLaws 826
-  failedLaws 19
+  pendingLaws 827
+  failedLaws 18
   partialLaws 0
   partialRefresh true
   laws obj_root_laws
@@ -1100,13 +1100,16 @@ obj_root_laws_the_births_deaths_and_marriages_registration_act_1886:
   index 19
   slug the-births-deaths-and-marriages-registration-act-1886
   title `The Births, Deaths and Marriages Registration Act, 1886`
-  status failed
+  status pending
   cacheFile data/cache/laws/the-births-deaths-and-marriages-registration-act-1886.lino
   sourceUrl `https://www.indiacode.nic.in/handle/123456789/2309`
   fetchedAt obj_root_laws_the_births_deaths_and_marriages_registration_act_1886_fetched_at
   sectionCount 0
-  error `Request timed out for https://www.indiacode.nic.in/handle/123456789/2309`
+  error obj_root_laws_the_births_deaths_and_marriages_registration_act_1886_error
 obj_root_laws_the_births_deaths_and_marriages_registration_act_1886_fetched_at:
+  string
+  line
+obj_root_laws_the_births_deaths_and_marriages_registration_act_1886_error:
   string
   line
 obj_root_laws_the_madras_bengal_and_bombay_children_supplementary_act_1925:
